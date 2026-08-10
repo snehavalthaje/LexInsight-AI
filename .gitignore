@@ -5,6 +5,7 @@ __pycache__/
 
 # Environment
 .env
+.env.*
 
 # VS Code
 .vscode/
@@ -12,5 +13,8 @@ __pycache__/
 # Node
 node_modules/
 
-# Build
+# Frontend build
 dist/
+
+# Uploaded documents
+backend/uploads/
